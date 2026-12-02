@@ -1,14 +1,15 @@
 {
-  "updatedAt": "2026-11-24",
+  "updatedAt": "2026-12-03",
   "description": "KIBU AI 주력 모델 카탈로그 및 역할별 자동 배정·강등 정책 (향후 신형 모델 출시 시 앱 재설치 없이 자동 반영됩니다)",
   "roleDefaults": {
     "gemini": {
-      "top": "gemini-4-argon",
+      "top": "gemini-4-carbon",
+      "highDraft": "gemini-4-neon",
       "standard": "gemini-3.8-flash",
       "fast": "gemini-3.5-flash-lite"
     },
     "openai": {
-      "top": "gpt-6.1-sol",
+      "top": "gpt-6.2-sol",
       "standard": "gpt-6-sol",
       "fast": "gpt-6-luna",
       "safeAnchor": "gpt-5.4",
@@ -18,13 +19,13 @@
   "downgradeChains": {
     "gemini": [
       "gemini-4-carbon",
-      "gemini-4-argon",
       "gemini-4-neon",
       "gemini-4-hydrogen",
       "gemini-3.8-flash",
       "gemini-3.5-flash-lite"
     ],
     "openaiSol": [
+      "gpt-6.2-sol",
       "gpt-6.1-sol",
       "gpt-6-sol",
       "gpt-5.4"
@@ -38,20 +39,26 @@
   "models": [
     {
       "provider": "openai",
+      "modelId": "gpt-6.2-sol",
+      "friendlyRoleNote": "최상위 무축소 스캔 · 심층 생기부 초안 권장",
+      "recommended": true
+    },
+    {
+      "provider": "openai",
       "modelId": "gpt-6.1-sol",
-      "friendlyRoleNote": "고급 초안 작성 · 정밀 손글씨 재확인 권장",
+      "friendlyRoleNote": "고급 초안 작성 · 정밀 손글씨 호환",
       "recommended": true
     },
     {
       "provider": "openai",
       "modelId": "gpt-6-sol",
-      "friendlyRoleNote": "표준 초안 작성 · 스캔 판독 균형 권장",
+      "friendlyRoleNote": "표준 초안 작성 · 문체·바이트 정제 주력",
       "recommended": true
     },
     {
       "provider": "openai",
       "modelId": "gpt-6-luna",
-      "friendlyRoleNote": "빠른 규칙 점검 · 가벼운 정리용",
+      "friendlyRoleNote": "초고속 원문·기재규칙 점검용",
       "recommended": true
     },
     {
@@ -74,20 +81,14 @@
     },
     {
       "provider": "gemini",
-      "modelId": "gemini-4-argon",
-      "friendlyRoleNote": "흐린 손글씨 · 시각 활동지 정밀 판독 권장",
+      "modelId": "gemini-4-carbon",
+      "friendlyRoleNote": "흐린 손글씨 · 시각 활동지 최상위 정밀 판독 권장 (유료키 전용)",
       "recommended": true
     },
     {
       "provider": "gemini",
       "modelId": "gemini-4-neon",
-      "friendlyRoleNote": "Gemini 4 신형 고성능 추론·시각 판독 모델",
-      "recommended": true
-    },
-    {
-      "provider": "gemini",
-      "modelId": "gemini-4-carbon",
-      "friendlyRoleNote": "고난도 손글씨 · 복합 탐구 분석용 (유료키 전용)",
+      "friendlyRoleNote": "Gemini 4 고속·정밀 추론 · 초안 작성용",
       "recommended": true
     },
     {
@@ -99,7 +100,7 @@
     {
       "provider": "gemini",
       "modelId": "gemini-3.8-flash",
-      "friendlyRoleNote": "빠르고 정확한 스캔 판독 · 가성비 초안 권장",
+      "friendlyRoleNote": "빠르고 정확한 학번 식별 · 가성비 초안 권장",
       "recommended": true
     },
     {
