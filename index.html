@@ -10,7 +10,7 @@
 
     <link rel="icon" type="image/x-icon" href="favicon.ico">
     <meta property="og:title" content="KIBU — 학교생활기록부 집필 작업실">
-    <meta property="og:description" content="60쪽 묶음 스캔본도, 이름 적힌 발표자료 서른 개도 한꺼번에 넣으면 학생별 서랍으로 모입니다. 자료 정리부터 원문 대조·나이스 마감까지 한 화면에서 끝내세요.">
+    <meta property="og:description" content="묶음 PDF·설문 엑셀과 학생별 과제를 [학급 자료 가져오기] 하나로 넣으세요. 애매한 파일은 먼저 배정 방식을 확인합니다.">
     <meta property="og:image" content="https://kibuai.github.io/Kibu-site/img/01_메인화면_전체.png?v=201">
     <meta property="og:url" content="https://kibuai.github.io/Kibu-site/">
 
@@ -62,7 +62,7 @@
             <div class="row align-items-end g-4">
                 <div class="col-lg-8" data-aos="fade-up" data-aos-duration="700">
                     <div class="hero-eyebrow">
-                        <span class="ver-chip">v2.2.0</span>
+                        <span class="ver-chip">v2.2.1</span>
                         <span>교무실 전용 Windows 생기부 집필 작업실</span>
                     </div>
                     <h1 class="hero-headline">
@@ -70,7 +70,7 @@
                         <span class="serif-em">한꺼번에 넣으면 학생별 서랍으로 모입니다</span>
                     </h1>
                     <p class="hero-lead mb-0">
-                        흩어진 활동지 스캔본과 발표 파일들을 일일이 찾아 짝짓지 마세요. 자료 정리부터 원문 대조, 나이스 마감까지 한 화면에서 차분히 이어집니다.
+                        <strong>[학급 자료 가져오기]</strong>에서 묶음 PDF·설문 엑셀·학생별 과제를 함께 고르세요. 파일째 넣을지 나눠 배정할지 애매한 자료는 저장 전에 확인할 수 있습니다.
                     </p>
                 </div>
                 <div class="col-lg-4 text-lg-end" data-aos="fade-up" data-aos-delay="90">
@@ -308,7 +308,7 @@
                         </div>
 
                         <div class="studio-status-footer">
-                            <span data-studio-caption>60쪽 묶음 스캔본은 페이지별로, 이름 적힌 PPT·한글·ZIP 묶음은 학생별 서랍으로 자동 합산됩니다.</span>
+                            <span data-studio-caption>묶음 PDF와 학생별 과제를 같은 버튼으로 가져오고, 배정 방식이 애매한 파일만 확인합니다.</span>
                             <span style="color:#dfbd7c;">화면 가운데 버튼으로 언제든 멈추거나 재생할 수 있습니다</span>
                         </div>
                     </div>
@@ -331,8 +331,8 @@
             <div class="ledger-grid" data-aos="fade-up">
                 <div class="ledger-cell">
                     <span class="ledger-idx">01 — AUTO ROUTING</span>
-                    <h3>통스캔 PDF + 발표 파일 30개 동시 분류</h3>
-                    <p>60쪽 묶음 스캔본과 이름 적힌 PPT·한글·ZIP 파일을 출석부와 대조해 각 학생 서랍으로 자동 합산합니다.</p>
+                    <h3>학급 자료 가져오기 버튼 하나로</h3>
+                    <p>묶음 PDF는 페이지별로, 설문 엑셀·CSV는 행별로, 명렬과 일치하는 한글·PPT 등 개별 파일은 파일째 배정합니다. ZIP 안에 형식이 섞여 있어도 파일별로 나눠 처리합니다.</p>
                 </div>
                 <div class="ledger-cell">
                     <span class="ledger-idx">02 — SCAN VERIFICATION</span>
@@ -398,7 +398,7 @@
                     <div class="download-card p-4 p-md-5 text-center">
                         <div class="d-inline-flex align-items-center gap-2 px-3 py-1 rounded-pill mb-4" style="background:rgba(0,0,0,0.28); border:1px solid rgba(255,255,255,0.1);">
                             <span class="badge" style="background:#2d5e49; color:#eef7f2;">최신 릴리스</span>
-                            <span class="small version-pill">26.12.03 · v2.2.0</span>
+                            <span class="small version-pill">26.12.08 · v2.2.1</span>
                         </div>
 
                         <div class="d-grid gap-3 d-sm-flex flex-wrap justify-content-center mb-3">
@@ -455,7 +455,7 @@
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <script src="js/studio-showcase.js?v=20261124"></script>
+    <script src="js/studio-showcase.js?v=20261208"></script>
     <script>
         AOS.init({ once: true, offset: 80, duration: 650, easing: 'ease-out-cubic' });
     </script>
