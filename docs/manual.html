@@ -166,15 +166,11 @@
                         </div>
 
                         <ul>
-                            <li><strong>열린 뒤에는 화면 중앙 안내 카드를 그대로 따라가세요:</strong> 학급이 열리면 중앙에 <strong>1. 학생 명단 &rarr; 2. 자료 연결 &rarr; 3. 초안 집필</strong> 순서로 지금 필요한 다음 행동만 깔끔하게 안내해 줍니다. 카드 위에 출석부나 과제 파일을 바로 끌어다 놓아도 자동으로 구분해 처리합니다.</li>
+                            <li><strong>화면 중앙의 안내 카드에서 시작하세요:</strong> <strong>[출석부(명렬표) 열기]</strong>로 학생 명단을 먼저 넣거나, <strong>[학급 자료 가져오기]</strong>로 묶음 PDF·설문 표·학생별 과제를 가져올 수 있습니다. 이어서 <strong>1. 학생 명단 &rarr; 2. 자료 연결 &rarr; 3. 초안 집필</strong> 순서로 안내합니다.</li>
                             <li><strong>다음 반으로 넘어갈 때도 왼쪽 위 학급 메뉴 하나면 끝납니다:</strong> 한 반 작업을 마치고 왼쪽 위 학급 드롭다운에서 <strong>[새 학급 만들기]</strong>를 누르면 학생 명단과 활동지는 깨끗하게 비워지고, 선생님이 맞춰 두신 <strong>생기부 영역·작성 방식·목표 바이트는 그대로 유지</strong>됩니다.</li>
                             <li>집필 화면 양옆의 <strong>[학생] · [검토] 책갈피</strong>는 창이 좁은 노트북에서는 자동으로 접혀 원고 공간을 넓혀 주며, 언제든 클릭 한 번으로 여닫을 수 있습니다.</li>
                         </ul>
 
-                        <div class="mockup-frame">
-                            <div class="mockup-header"><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>
-                            <img src="../img/26_스마트_단계안내.png?v=201" alt="단계별 시작 안내 화면">
-                        </div>
                     </section>
 
                     <!-- 3. 자료 가져오기 -->
@@ -227,29 +223,54 @@
                             </div>
                         </div>
 
-                        <h3>방법 A: 30명 묶음 스캔 PDF 2판 승강 칠판으로 배분하기</h3>
-                        <p><strong>[학급 자료 가져오기]</strong>로 묶음 스캔 PDF를 고른 뒤, 확인 목록에서 <strong>[여러 학생 자료: PDF 페이지별 배정]</strong>을 선택하세요. <strong>1판 칠판</strong>에서 장수와 방식을 고르고 <strong>2판 확인 칠판</strong>에서 페이지를 검토해 저장합니다. 여러 쪽짜리 PDF가 한 학생의 보고서라면 <strong>[파일째: 학번 이름]</strong> 또는 <strong>[파일 전체를 넣을 학생 선택]</strong>을 고르세요.</p>
-                        <div class="mockup-frame">
-                            <div class="mockup-header"><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>
-                            <img src="../img/02_자료_드래그앤드롭.png?v=201" alt="1판 장수 및 배정 방식 선택 칠판">
-                        </div>
-                        <div class="mockup-frame">
-                            <div class="mockup-header"><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>
-                            <img src="../img/09_학생자료_자동배분.png?v=201" alt="2판 드래그 위치 고정 확대 및 원클릭 배정 화면">
-                        </div>
+                        <h3 id="bundle-assignment" class="mt-4" style="scroll-margin-top: 6rem;">방법 A: 여러 학생을 스캔한 PDF 페이지별 배정</h3>
+                        <p>아래 화면은 Kibu v2.2.1의 가상 학급 예시입니다. 이미지를 누르면 원본 크기로 볼 수 있습니다.</p>
+
+                        <h4 class="h6 mt-4">파일을 고르고 가져오는 방식 확인</h4>
+                        <p><strong>[학급 자료 가져오기]</strong>에서 묶음 PDF를 고릅니다. 확인창에서 PDF의 처리 방식을 <strong>[여러 학생 자료: PDF 페이지별 배정]</strong>으로 바꾼 뒤 <strong>[선택한 방식으로 가져오기]</strong>를 누르세요. 여러 쪽이어도 한 학생의 보고서라면 <strong>[파일째: 학번 이름]</strong>이나 <strong>[파일 전체를 넣을 학생 선택]</strong>을 고릅니다.</p>
+                        <figure class="my-3">
+                            <div class="mockup-frame mt-0 mb-2">
+                                <a href="../img/bundle-import-route-221.png" aria-label="자료 가져오기 확인창을 원본 크기로 보기"><img src="../img/bundle-import-route-221.png" width="1140" height="577" loading="lazy" alt="자료 가져오기 확인창에서 여러 학생 자료: PDF 페이지별 배정을 선택한 화면"></a>
+                            </div>
+                            <figcaption class="small text-secondary">가져오기 확인창 — 여러 학생이 한 PDF에 있다면 페이지별 배정을 고릅니다.</figcaption>
+                        </figure>
+
+                        <h4 class="h6 mt-4">1판 — 학생당 쪽 수와 배정 방식</h4>
+                        <ul>
+                            <li>학생당 쪽 수가 같으면 <strong>[1쪽씩]</strong>, <strong>[2쪽씩 (양면)]</strong>, <strong>[3쪽씩]</strong>, <strong>[4쪽씩]</strong> 중에서 고릅니다. 5쪽 이상은 숫자를 적고 <strong>[장수 적용]</strong>을 누릅니다. 쪽 수가 제각각이면 <strong>[학생마다 다름 (가변 쪽수)]</strong>을 고릅니다.</li>
+                            <li>출석부 순서와 스캔 순서가 맞으면 <strong>[학번 순서대로 일괄 배정]</strong>, 순서가 섞였거나 빠진 학생이 있으면 <strong>[AI로 학번·이름 읽어서 자동 배치]</strong>로 후보를 만든 뒤 확인하세요. 직접 배정하려면 <strong>[↑ 수동 확인 칠판 바로 열기]</strong>를 누릅니다.</li>
+                        </ul>
+                        <p>PDF의 텍스트에서 학번을 읽어 바로 2판이 열리는 경우도 있습니다. 장수나 방식을 바꾸려면 2판에서 <strong>[↓ 1판 내리기 (장수·방식 변경)]</strong>를 사용하세요.</p>
+                        <figure class="my-3">
+                            <div class="mockup-frame mt-0 mb-2">
+                                <a href="../img/bundle-board1-221.png" aria-label="1판을 원본 크기로 보기"><img src="../img/bundle-board1-221.png" width="1680" height="1170" loading="lazy" alt="1판에서 학생당 2쪽씩 양면으로 묶고 학번순, AI 인식, 수동 확인 중 고르는 화면"></a>
+                            </div>
+                            <figcaption class="small text-secondary">1판 — 양면 활동지 12쪽을 2쪽씩 묶는 예시입니다.</figcaption>
+                        </figure>
+
+                        <h4 class="h6 mt-4">2판 — 원본 확인, 학생 선택, 저장</h4>
                         <ol>
-                            <li><strong>1판 — 학생당 장수 &amp; 배정 방식 선택:</strong> 한 학생당 쪽수(<code>1쪽씩 ~ 4쪽씩</code> 또는 장수가 제각각일 때 <strong>[학생마다 다름 · AI 자동 묶기]</strong>)를 고른 뒤, 순서대로 스캔하셨으면 <strong>[학번 순서대로 일괄 배정]</strong>을, 순서가 섞였으면 <strong>[AI로 학번·이름 읽어서 자동 배치]</strong>를 누릅니다. (학번이 종이 위·아래 어디에 적혀 있든 AI가 찾아 배치합니다!)</li>
-                            <li><strong>2판 — 원하는 위치 드래그 고정 확대:</strong> 중앙 위쪽 전체 페이지에서 학번·이름이 있는 곳(상단·하단 어디든)으로 파란 틀을 드래그해 맞추면 아래쪽에 크게 확대되어 보이며, <strong>다른 학생들로 넘어가도 그 확대 위치가 그대로 유지</strong>됩니다.</li>
-                            <li><strong>원클릭 배정 &amp; 같은 학생 또 누르면 합치기:</strong> 오른쪽 학생 명단 버튼은 배정 후에도 사라지지 않습니다. 이어지는 뒷장 페이지에서 같은 학생 버튼을 한 번 더 누르기만 하면 한 묶음으로 자동 병합됩니다.</li>
-                            <li><strong>배정 페이지 버튼 &amp; 건너뛰기/배정 제거:</strong> 상단 <code>배정 페이지</code>의 나열식 버튼(<code>1쪽</code>, <code>2쪽</code>)을 눌러 쪽을 바로 확인하고, 잘못 들어간 쪽이나 빈 백지·표지는 오른쪽 <strong>[배정 제거 / 건너뛰기 &rarr;]</strong> 버튼 하나로 정리한 뒤 <strong>[확정된 N건 저장]</strong>을 누르세요.</li>
+                            <li><strong>왼쪽 묶음 목록</strong>에서 자료를 고릅니다. 중앙 위의 <strong>[1쪽]</strong>, <strong>[2쪽]</strong> 같은 쪽 번호 버튼으로 묶음 안의 각 쪽을 확인합니다. 화면 오른쪽 위의 숫자 버튼 두 개는 각각 <strong>미배정만 보기</strong>, <strong>전체 보기</strong>입니다.</li>
+                            <li><strong>중앙 왼쪽</strong>의 전체 스캔에서 학번·이름 위치를 클릭하거나 끌면 <strong>중앙 오른쪽</strong>에 확대됩니다. 확대 화면에서 마우스 휠이나 <strong>[－]</strong>·<strong>[＋]</strong>로 배율을 바꾸고, 드래그로 위치를 조정합니다. 위치는 다음 학생으로 이동해도 유지되며, <strong>[초기화]</strong>로 기본 위치와 배율로 돌아갑니다.</li>
+                            <li><strong>오른쪽 학생 명단</strong>에서 이름을 클릭해 배정합니다. 미배정 뒷장을 선택한 상태에서 앞장과 같은 학생을 클릭하면 기존 묶음에 합쳐집니다. <strong>[배정 후 다음 이동]</strong>을 켜면 배정하고 바로 다음 미배정 항목으로 이동합니다.</li>
+                            <li><strong>확대 화면 아래</strong>에서 상태에 맞는 버튼을 씁니다.
+                                <ul>
+                                    <li><strong>[✕ 배정 빼기]</strong>: 잘못 지정된 학생을 빼고 미배정으로 돌립니다. 여러 쪽 묶음에서 한 쪽만 빼려면 해당 쪽을 연 뒤 <strong>[✕ 현재 N쪽만 배정 빼기]</strong>를 누르세요.</li>
+                                    <li><strong>[⏸ 보류 · 건너뛰기 →]</strong>: 판단이 어려운 미배정 항목을 남겨 두고 다음 항목을 확인합니다.</li>
+                                    <li><strong>[⊘ 저장 제외 (표지·백지)]</strong>: 표지·백지 등 선택한 항목을 이번 저장에서 제외합니다. 여러 쪽 묶음에서 한 쪽만 제외하려면 먼저 그 쪽을 별도 항목으로 분리하세요.</li>
+                                </ul>
+                            </li>
+                            <li>오른쪽 아래 <strong>[확정된 N건 저장]</strong>을 누릅니다. 미배정 항목이 남았다면 확정된 자료만 먼저 저장하고 배정을 계속할 수 있습니다.</li>
                         </ol>
+                        <figure class="my-3">
+                            <div class="mockup-frame mt-0 mb-2">
+                                <a href="../img/bundle-board2-221.png" aria-label="2판을 원본 크기로 보기"><img src="../img/bundle-board2-221.png" width="2040" height="1185" loading="lazy" alt="2판에서 왼쪽 묶음 목록, 가운데 전체 스캔과 확대 및 처리 버튼, 오른쪽 학생 명단이 보이는 화면"></a>
+                            </div>
+                            <figcaption class="small text-secondary">2판 — 전체 스캔, 확대 화면과 세 처리 버튼, 학생 명단을 한 화면에서 봅니다.</figcaption>
+                        </figure>
 
                         <h3>방법 B: 학생 이름이 적힌 발표 PPT·한글 파일 여러 개(.zip 포함) 한꺼번에 자동 배분하기</h3>
                         <p>구글 클래스룸·리로스쿨·패들렛 등에서 학생별로 제출받은 파일들(예: <code>김하늘_촉매발표.pptx</code>, <code>10601_김하늘_탐구보고서.hwpx</code>, <code>박서연발표자료.pptx</code>)이나 압축파일(<code>.zip</code>)이 있다면 1차 스캔본을 넣은 뒤에도 언제든 한꺼번에 합산할 수 있습니다.</p>
-                        <div class="mockup-frame">
-                            <div class="mockup-header"><div class="dot"></div><div class="dot"></div><div class="dot"></div></div>
-                            <img src="../img/03_학생별_보관함.png?v=201" alt="개별 자료 탭 드래그 앤 드롭">
-                        </div>
                         <ul>
                             <li><strong>[학급 자료 가져오기]</strong>를 누르거나 안내 카드의 놓는 영역에 파일 여러 개(또는 폴더·ZIP)를 끌어다 놓으세요. 파일명이나 학생별 하위 폴더가 명렬의 한 학생과 일치하면 파일째 배정합니다.</li>
                             <li>동명이인, 학번·이름 불일치, 이름 없는 파일은 한 목록에서 확인합니다. 학생을 직접 고르거나 미리보기로 열고, 그때 처리하지 않을 파일은 <strong>[가져오지 않음]</strong>으로 두세요. 선택하지 않은 파일은 임시 학생에게도 저장하지 않습니다.</li>
